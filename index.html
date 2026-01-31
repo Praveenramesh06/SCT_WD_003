@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LANDING PAGE -->
+  <div id="menu">
+    <h1>Tic Tac Toe</h1>
+    <button onclick="startGame('computer')">Play vs Computer</button>
+    <button onclick="startGame('player')">Two Player Game</button>
+  </div>
+
+  <!-- GAME PAGE -->
+  <div id="game" class="hidden">
+    <h2 id="status">Player X Turn</h2>
+
+    <div class="board">
+      <div class="cell" onclick="handleClick(0)"></div>
+      <div class="cell" onclick="handleClick(1)"></div>
+      <div class="cell" onclick="handleClick(2)"></div>
+
+      <div class="cell" onclick="handleClick(3)"></div>
+      <div class="cell" onclick="handleClick(4)"></div>
+      <div class="cell" onclick="handleClick(5)"></div>
+
+      <div class="cell" onclick="handleClick(6)"></div>
+      <div class="cell" onclick="handleClick(7)"></div>
+      <div class="cell" onclick="handleClick(8)"></div>
+    </div>
+
+    <button onclick="resetGame()">Restart</button>
+    <button onclick="goBack()">Back to Menu</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
